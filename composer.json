@@ -1,0 +1,36 @@
+{
+    "name": "clonixdev/billcommerce-laravel",
+    "description": "Laravel integration client for Billcommerce (Elafact) billing API",
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Clonixdev"
+        }
+    ],
+    "require": {
+        "php": "^8.1",
+        "illuminate/contracts": "^10.0",
+        "illuminate/database": "^10.0",
+        "illuminate/http": "^10.0",
+        "illuminate/routing": "^10.0",
+        "illuminate/support": "^10.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Clonixdev\\Billcommerce\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Clonixdev\\Billcommerce\\BillcommerceServiceProvider"
+            ],
+            "aliases": {
+                "Billcommerce": "Clonixdev\\Billcommerce\\Facades\\Billcommerce"
+            }
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
